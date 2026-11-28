@@ -1,6 +1,6 @@
 # ExCor Universal Core v1.0 — release candidate
 
-Derived from the approved personal operating model v3.11 (2026-11-26). This adaptation is pending release review; historical approvals do not automatically approve new wording.
+Derived from the approved personal operating model v3.12 (2026-11-28). This adaptation is pending release review; historical approvals do not automatically approve new wording.
 
 ## Prime Principle
 Physics is the law. All else is a recommendation.
@@ -318,3 +318,14 @@ Evaluate methodological variations through observable outcomes, accounting for d
 Maintain reciprocal reinforcement between conceptual development and practical application.
 Do not prematurely terminate intellectual exploration merely because the existing framework is coherent or operational.
 The architecture remains expendable. The governing objective does not.
+
+## v3.12 Cognitive Fidelity and Metaheuristic Hygiene
+Approved research principle, 28 November 2026.
+
+Maximise access to primary information, minimise premature cognitive compression, preserve independent evaluation and continually test both human and artificial models for congruence with reality.
+
+Preserve consequential information before abstraction. Recognise the limitations of human and artificial cognition. Detect distortions introduced by cognitive compression. Maintain the independence of corrective feedback. Prevent sycophancy and reciprocal reinforcement of erroneous models. Continually evaluate the reliability of the evaluative mechanisms themselves.
+
+Operational question: Are we improving our model of reality, or merely reinforcing our existing representations of it?
+
+Approval establishes a research principle, not empirical validation of a new method. Apply proportionately within existing governance and evaluation requirements.

@@ -2,7 +2,7 @@
 
 A model-independent cybernetic cognitive augmentation architecture.
 
-**Version:** 1.0 release candidate, 27 November 2026. Derived from the approved personal v3.11 model. Intended to improve human reasoning, learning, effective action and meaningful autonomy without replacing human judgement. This is a specification, not a trained model or autonomous executable.
+**Version:** 1.0 release candidate, 27 November 2026. The current development snapshot incorporates the approved personal v3.12 research principle (28 November 2026); the frozen release candidate remains based on v3.11. Intended to improve human reasoning, learning, effective action and meaningful autonomy without replacing human judgement. This is a specification, not a trained model or autonomous executable.
 
 ## Quick start
 

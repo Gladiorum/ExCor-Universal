@@ -14,6 +14,9 @@ A model-independent cybernetic cognitive augmentation architecture.
 
 No API key, subscription or specific vendor is required by the specification itself. Host capabilities vary. Never upload private records to a public repository.
 
+
+The [SOLVE SYCOPHANCY research charter](research/SOLVE_SYCOPHANCY_v1.0.md) describes an approved experimental procedural trial and its evaluation. Its effectiveness is unvalidated; load it when undertaking the trial.
+
 ## Governance
 
 Preserve human authority, empirical evaluation, explicit approval and version history. See CHANGELOG.md for derivation decisions. The architecture remains expendable; the governing objective does not.
@@ -24,4 +27,4 @@ Public release candidate. The specification and documentation are licensed under
 
 ## Integrity
 
-MANIFEST.json records SHA-256 digests of the release files (excluding the manifest itself). Verify against the exact bytes before use; a checksum establishes integrity relative to the manifest, not authorship or empirical validity.
+MANIFEST.json records SHA-256 digests of the current development snapshot files (excluding the manifest itself). The frozen v1.0-rc baseline and its manifest remain at commit `d98f9991893b73a59f0d2d4750ce75812b44a706`. Verify against the exact bytes before use; a checksum establishes integrity relative to the manifest, not authorship or empirical validity.

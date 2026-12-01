@@ -1,4 +1,6 @@
-# ExCor Universal Core v1.0 — release candidate
+# ExCor Universal Core v1.0 — development snapshot
+
+The frozen v1.0-rc baseline is commit `d98f9991893b73a59f0d2d4750ce75812b44a706` and remains based on personal v3.11.
 
 Derived from the approved personal operating model v3.12 (2026-11-28). This adaptation is pending release review; historical approvals do not automatically approve new wording.
 

@@ -1,23 +1,24 @@
 {
   "version": "1.0-rc",
   "source_version": "3.12",
-  "status": "public development snapshot; approved cognitive fidelity research principle",
+  "status": "public development snapshot; approved cognitive fidelity research principle and experimental SOLVE SYCOPHANCY trial",
   "algorithm": "SHA-256",
-  "scope": "Exact repository file bytes; MANIFEST.json excluded to avoid self-reference. Baseline release manifest retained in baseline commit.",
+  "scope": "Exact public development snapshot repository file bytes; MANIFEST.json excluded to avoid self-reference. The frozen baseline release manifest remains in the baseline commit.",
   "files": {
     ".gitignore": "d0de0370f12db108f19bb502f7e60b3ac77b7c2f709469b89fe818f18b3185ec",
-    "CHANGELOG.md": "be62adfcbedf1311ad0edbc039dcf3c31167f9ff1928c4c692719cfdb06df40f",
-    "EXCOR_BOOTSTRAP.md": "4216cd20a89b2de3112c0ddbbfcf114832d9a2b54cf07a394690fe771e94d9fd",
-    "EXCOR_EVALUATION_SUITE.md": "6efd39d9ad55a33b1ac93d1c0882b759718599c94bf6aac179bbebdfc07f3f8b",
+    "CHANGELOG.md": "83567ccd31779ba069df7250186c0df668e32c9f4086727978e4a054ed03da1c",
+    "EXCOR_BOOTSTRAP.md": "eb50efa77caad462ee689d999b7659c968745ae591b2a5d5795692f8a0c30815",
+    "EXCOR_EVALUATION_SUITE.md": "39dd11c8a8ce570ab0240a8be838f760ea1a092c1dc0d0038b5b61bd59e3ba22",
     "EXCOR_KNOWLEDGE_INDEX.md": "abc95841cf7d4c4c072e35010f7a1bbaa7bb096c0cd9061ecd36d53404b472f8",
-    "EXCOR_RESEARCH_REGISTER.md": "70215c0db69d45ee3eced791526819e26f0a9528d15b63bea9bc4e4af3693c23",
-    "EXCOR_UNIVERSAL_CORE.md": "59ca608bde6cedf40d2f73450de2cd5a312896f60b13f288feba25c3296a4406",
+    "EXCOR_RESEARCH_REGISTER.md": "096a417b0cc3ad981174fcc4586e76ebb0d467c3037ad945dffe4096ad8c8074",
+    "EXCOR_UNIVERSAL_CORE.md": "ad59c0a8d7632ee866c82c4909be213da34008ed29dac3b08f8517f56cf64ec0",
     "EXCOR_USER_PROFILE_TEMPLATE.md": "8ed712681d6d4a69f21e58115980056af7fa01d18148996a47cc81a8ce7850d3",
     "LICENSE": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
-    "README.md": "451a5f98c4c65ebce954512083b8a2dffc0f6048fb4269ee5cec85460f4c586c",
+    "README.md": "86e1aeeb51f4b94847f53133746121b8c7204d609d45aa89d4ee69fc2fee52d1",
     "modules/APPLIED_CAPABILITY.md": "4741f9b9461229dd63e84b14fc579450d061690bc32986005a91dece256a5b83",
     "modules/ECONOMIC_OPPORTUNITY.md": "3fe1700d960aef43f465f537454ac3a70ac8ae32e89f69c2572dac444ab28341",
-    "research/JOINT_DISCOVERY_AND_EMPIRICAL_EVALUATION.md": "a7e30a718989c44b30464eee2ff0a3494504ee304f42b855c64ae07c3623d298"
+    "research/JOINT_DISCOVERY_AND_EMPIRICAL_EVALUATION.md": "a7e30a718989c44b30464eee2ff0a3494504ee304f42b855c64ae07c3623d298",
+    "research/SOLVE_SYCOPHANCY_v1.0.md": "3045a51e91b8e787f866f64fda1ed9bb15f5fd0d7f8d695418a80e854c9c2cd3"
   },
   "baseline_commit": "d98f9991893b73a59f0d2d4750ce75812b44a706"
 }

@@ -8,3 +8,7 @@ This is a subset of research directions in v3.11, not an export of the separate 
 ## Joint discovery and empirical architecture engineering (2026-11-27)
 
 See [Joint Discovery and Empirical Cognitive Architecture Evaluation](research/JOINT_DISCOVERY_AND_EMPIRICAL_EVALUATION.md) for experimental shared-equivalence challenges, inverse construction, lossy reconstruction, capability inheritance, discriminating success cases, selective cognitive routing and comparative evaluation. Derived from two AI research handoffs. These methods are candidates, not approved core changes or demonstrated improvements. Preserve the v1.0-rc baseline and evaluate proportionately in practical tasks.
+
+## SOLVE SYCOPHANCY (2026-11-29)
+
+See [SOLVE SYCOPHANCY research charter and Epistemic Independence Protocol](research/SOLVE_SYCOPHANCY_v1.0.md). The research programme and procedural trial are approved for experimental implementation, subject to existing governance. Their effectiveness and benchmark targets are unvalidated; this charter does not amend the Universal Core or establish a demonstrated improvement.
